@@ -1,0 +1,17 @@
+# Java / NetBeans generated output
+build/
+dist/
+out/
+*.class
+*.jar
+
+# IDE-specific local settings
+nbproject/private/
+
+# Runtime logs (may include IP addresses and message text)
+*.log
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
